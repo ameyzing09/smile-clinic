@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "index",
+    "title": "Home",
+    "page_type": "landing",
+    "description": "Full-width hero section with family photo background, centered headline 'Bright Smiles Start Here', subheadline 'Modern dental care with a gentle touch \u2014 for every age, every smile.' Two prominent CTAs: 'Book Appointment' and 'Call Now'. Services grid with 6 cards (General Dentistry, Cosmetic Dentistry, Orthodontics, Root Canal, Dental Implants, Pediatric). Why Choose Us section with 5 feature cards. Patient testimonials carousel. Statistics bar with clinic highlights. Footer with contact info and social links.",
+    "status": "new"
+  },
+  {
+    "slug": "about",
+    "title": "About",
+    "page_type": "content",
+    "description": "Hero section with clinic interior photo and 'About Our Clinic' headline. Two-column layout: left side has clinic description and philosophy text blocks, right side features Dr. profile card with photo and credentials. Below: 4-column grid showcasing clinic environment features with icons (Hygienic & sterilized, Modern equipment, Comfortable waiting, Child-friendly space). Clean typography with generous whitespace.",
+    "status": "new"
+  },
+  {
+    "slug": "contact",
+    "title": "Contact",
+    "page_type": "contact",
+    "description": "Split layout: left half contains contact information in structured blocks (address, phone, email, hours), right half has appointment booking form with fields for Name, Phone, Email, Preferred Date, Message, and submit button. Below: full-width embedded Google Maps section. Header reads 'Get in Touch' with subtitle 'We're here to help you achieve a healthy, confident smile.'",
+    "status": "new"
+  }
+]
